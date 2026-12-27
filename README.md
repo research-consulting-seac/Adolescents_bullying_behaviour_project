@@ -55,7 +55,6 @@ According to the research report, the project combines:
 
 - **UDAYA Wave 1 data**
 - **UDAYA Wave 2 data**
-- **Publicly available secondary survey data**
 
 The public dataset is available through the [Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZJPKW5).
 
@@ -252,9 +251,10 @@ This project demonstrates SEAC's approach to data preparation, quantitative mode
 
 The project is open to engagement from academic researchers, PhD and independent scholars, research institutions, NGOs and organisations seeking evidence-based analysis.
 
+- **Email:** [sea.consulting02@gmail.com](mailto:sea.consulting02@gmail.com)
 - **Instagram:** [@research_consulting_seac](https://www.instagram.com/research_consulting_seac/)
 
-For project discussions or research consultancy enquiries, please use the SEAC Instagram profile.
+For project discussions or research consultancy enquiries, please contact SEAC by email or through the SEAC Instagram profile.
 
 ---
 
